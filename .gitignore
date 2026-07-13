@@ -1,0 +1,7 @@
+# raw + processed data are NOT redistributed (fetch from PhysioNet / UCI / Sao Paulo)
+data/raw/
+data/processed/
+__pycache__/
+*.pyc
+.DS_Store
+results/*.pt

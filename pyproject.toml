@@ -1,0 +1,13 @@
+[project]
+name = "clinicalprior-nf"
+version = "0.1.0"
+description = "Healthy-only conditional-NF prior transferred to clinical populations (gait, handwriting) — detection + intent-recovery, no training on patient data"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "torch>=2.12", "zuko>=1.6", "pandas>=2.0", "pyarrow>=14",
+    "numpy>=1.26", "scipy>=1.11", "matplotlib>=3.8",
+    "requests>=2.31", "imageio>=2.31", "imageio-ffmpeg>=0.4",
+]
+
+[tool.uv]
+package = false

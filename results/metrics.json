@@ -1,0 +1,47 @@
+{
+ "gait": {
+  "modality": "gait",
+  "lens": "detection",
+  "n_subjects": {
+   "control": 16,
+   "park": 15,
+   "hunt": 20,
+   "als": 13
+  },
+  "held_out_nll_flow": -2.2443,
+  "held_out_nll_gmm": -0.3668,
+  "detection_auroc": {
+   "Parkinson": 0.907,
+   "Huntington": 0.92,
+   "ALS": 0.908,
+   "all_vs_control": 0.912
+  },
+  "severity_rho": {
+   "Parkinson": 0.293,
+   "Huntington": -0.589,
+   "ALS": 0.137
+  },
+  "note": "no per-step goal -> intent-recovery/projection not applicable (detection-only)"
+ },
+ "handwriting": {
+  "modality": "handwriting_spiral",
+  "lens": "detection+intent_recovery",
+  "n_subjects": {
+   "control": 15,
+   "parkinson": 25
+  },
+  "held_out_nll_flow": -8.5668,
+  "held_out_nll_gmm": -8.8084,
+  "detection_auroc_pd_vs_control": 0.864,
+  "raw_radial_dev_control": 0.0504,
+  "raw_radial_dev_pd": 0.087,
+  "proj_radial_dev_pd": 0.002,
+  "intent_recovery_dev_reduction_pct": 0.9747,
+  "tremor_frac_reduction_pd": 0.002,
+  "harm_rate_pd": 0.0,
+  "mean_alpha_pd": 0.6812,
+  "mean_alpha_control": 0.6734,
+  "gate_selectivity_pd_over_control": 1.012,
+  "note": "HONEST BOUNDARY: deviation reduction is template-anchored (pull toward the KNOWN ideal spiral), so it is near-tautological. The NF's genuine transfer is DETECTION (drawing-level surprise AUROC). The per-step surprise GATE is NOT selective (PD assist ~= control assist), so NF-projection is not shown to beat naive template-snapping for handwriting intent recovery \u2014 the deep claim does not transfer here."
+ }
+}
